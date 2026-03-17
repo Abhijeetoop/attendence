@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendPro - Sign In</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Base CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        :root {
+            --p-brand: #6366f1;
+            --p-brand-soft: rgba(99, 102, 241, 0.1);
+            --p-bg: #f8fafc;
+            --p-text: #0f172a;
+            --p-muted: #64748b;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #0f172a url('auth_bg.png') no-repeat center center fixed;
+            background-size: cover;
+            position: relative;
+        }
+
+        /* Subtle Overlay */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.4);
+            z-index: 0;
+        }
+
+        .auth-container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 440px;
+            padding: 2.5rem;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 32px;
+            box-shadow: 0 40px 80px -15px rgba(0, 0, 0, 0.35);
+            animation: fadeInScale 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.95) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .auth-logo {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .logo-glyph {
+            width: 60px;
+            height: 60px;
+            background: var(--p-brand);
+            color: white;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin: 0 auto 1.25rem;
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.25);
+            transform: rotate(-3deg);
+        }
+
+        .logo-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--p-text);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-name span { color: var(--p-brand); }
+
+        .auth-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .auth-header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--p-text);
+            margin-bottom: 0.5rem;
+        }
+
+        .auth-header p {
+            font-size: 0.95rem;
+            color: var(--p-muted);
+        }
+
+        .input-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .input-label {
+            display: block;
+            font-size: 0.825rem;
+            font-weight: 600;
+            color: var(--p-text);
+            margin-bottom: 0.5rem;
+            padding-left: 0.25rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 1.25rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--p-muted);
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .p-input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3.25rem;
+            background: white;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            color: var(--p-text);
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        .p-input:focus {
+            outline: none;
+            border-color: var(--p-brand);
+            box-shadow: 0 0 0 4px var(--p-brand-soft);
+        }
+
+        .p-input:focus + i {
+            color: var(--p-brand);
+        }
+
+        .p-btn {
+            width: 100%;
+            padding: 1.1rem;
+            background: var(--p-brand);
+            color: white;
+            border: none;
+            border-radius: 18px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .p-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px -5px rgba(99, 102, 241, 0.4);
+            filter: brightness(1.05);
+        }
+
+        .p-btn:active { transform: translateY(0); }
+
+        .p-switch {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--p-muted);
+        }
+
+        .p-switch a {
+            color: var(--p-brand);
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .p-switch a:hover {
+            text-decoration: underline;
+        }
+
+        /* Form Toggle Animation */
+        .auth-form {
+            display: none;
+            animation: slideUp 0.4s ease-out forwards;
+        }
+
+        .auth-form.active { display: block; }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .auth-container { margin: 1.5rem; padding: 2rem; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-logo">
+            <div class="logo-glyph"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="logo-name">Attend<span>Pro</span></div>
+        </div>
+
+        <!-- Login Form -->
+        <div id="login-form" class="auth-form active">
+            <div class="auth-header">
+                <h1>Welcome Back</h1>
+                <p>Sign in to your administration panel</p>
+            </div>
+            <form id="form-login">
+                <div class="input-group">
+                    <label class="input-label">Email Address</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="login-email" class="p-input" placeholder="admin@example.com" required autocomplete="email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label class="input-label">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="login-password" class="p-input" placeholder="••••••••" required autocomplete="current-password">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                </div>
+                <button type="submit" class="p-btn">
+                    Sign In <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </button>
+            </form>
+            <div class="p-switch">
+                New administrator? <a href="#" onclick="switchForm('signup')">Create Account</a>
+            </div>
+        </div>
+
+        <!-- Signup Form -->
+        <div id="signup-form" class="auth-form">
+            <div class="auth-header">
+                <h1>Join Platform</h1>
+                <p>Register your new institution account</p>
+            </div>
+            <form id="form-signup">
+                <div class="input-group">
+                    <label class="input-label">Full Name</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="signup-name" class="p-input" placeholder="John Doe" required>
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label class="input-label">Email Address</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="signup-email" class="p-input" placeholder="admin@example.com" required>
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label class="input-label">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="signup-password" class="p-input" placeholder="••••••••" required minlength="6">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                </div>
+                <button type="submit" class="p-btn">
+                    Register Institution <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </form>
+            <div class="p-switch">
+                Already have an account? <a href="#" onclick="switchForm('login')">Sign In</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>

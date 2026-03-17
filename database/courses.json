@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "B.Tech"
+  },
+  {
+    "id": 2,
+    "name": "B.Sc"
+  },
+  {
+    "id": 3,
+    "name": "B.Com"
+  },
+  {
+    "id": 4,
+    "name": "BCA"
+  },
+  {
+    "id": 5,
+    "name": "MCA"
+  }
+]

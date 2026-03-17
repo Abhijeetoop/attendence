@@ -1,0 +1,1590 @@
+[
+  {
+    "id": 1,
+    "roll": "CS001",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "course": "B.Tech",
+    "semester": "1",
+    "subjects": [
+      "Mathematics-I",
+      "Physics-I",
+      "Electrical Engg",
+      "Engg Drawing"
+    ]
+  },
+  {
+    "id": 2,
+    "roll": "CS002",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 3,
+    "roll": "CS003",
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 4,
+    "roll": "BS001",
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "course": "B.Sc",
+    "semester": "2",
+    "subjects": [
+      "Electricity & Magnetism",
+      "Algebra",
+      "Chemistry-II",
+      "Communication Skills"
+    ]
+  },
+  {
+    "id": 5,
+    "roll": "BT004",
+    "name": "Emily Blunt",
+    "email": "emily@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 6,
+    "roll": "BC001",
+    "name": "Frank Castle",
+    "email": "frank@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 7,
+    "roll": "BT005",
+    "name": "Grace Hopper",
+    "email": "grace@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 8,
+    "roll": "B.001",
+    "name": "Raj Srivastava",
+    "email": "raj.srivastava1@example.com",
+    "course": "B.Com",
+    "semester": "4",
+    "subjects": [
+      "Auditing",
+      "Income Tax-II",
+      "Indirect Taxes",
+      "Corporate Finance"
+    ]
+  },
+  {
+    "id": 9,
+    "roll": "B.002",
+    "name": "Tushar Kulkarni",
+    "email": "tushar.kulkarni2@example.com",
+    "course": "B.Sc",
+    "semester": "2",
+    "subjects": [
+      "Electricity & Magnetism",
+      "Algebra",
+      "Chemistry-II",
+      "Communication Skills"
+    ]
+  },
+  {
+    "id": 10,
+    "roll": "BC003",
+    "name": "Rajat Mehta",
+    "email": "rajat.mehta3@example.com",
+    "course": "BCA",
+    "semester": "2",
+    "subjects": [
+      "Data Structures",
+      "OOPs with C++",
+      "Maths-II",
+      "Accountancy"
+    ]
+  },
+  {
+    "id": 11,
+    "roll": "B.004",
+    "name": "Aditya Srivastava",
+    "email": "aditya.srivastava4@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 12,
+    "roll": "B.005",
+    "name": "Rajiv Verma",
+    "email": "rajiv.verma5@example.com",
+    "course": "B.Tech",
+    "semester": "1",
+    "subjects": [
+      "Mathematics-I",
+      "Physics-I",
+      "Electrical Engg",
+      "Engg Drawing"
+    ]
+  },
+  {
+    "id": 13,
+    "roll": "MC006",
+    "name": "Trisha Jain",
+    "email": "trisha.jain6@example.com",
+    "course": "MCA",
+    "semester": "1",
+    "subjects": [
+      "Advanced Algorithms",
+      "Computer Networks",
+      "Discrete Mathematics",
+      "OS Architecture"
+    ]
+  },
+  {
+    "id": 14,
+    "roll": "B.007",
+    "name": "Siddharth Chaudhary",
+    "email": "siddharth.chaudhary7@example.com",
+    "course": "B.Tech",
+    "semester": "6",
+    "subjects": [
+      "Compiler Design",
+      "AI",
+      "Computer Graphics",
+      "Analysis of Algorithms"
+    ]
+  },
+  {
+    "id": 15,
+    "roll": "BC008",
+    "name": "Ansh Saxena",
+    "email": "ansh.saxena8@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 16,
+    "roll": "B.009",
+    "name": "Karan Bansal",
+    "email": "karan.bansal9@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 17,
+    "roll": "B.010",
+    "name": "Akash Saxena",
+    "email": "akash.saxena10@example.com",
+    "course": "B.Com",
+    "semester": "1",
+    "subjects": [
+      "Financial Accounting",
+      "Business Law",
+      "Microeconomics",
+      "Business Org"
+    ]
+  },
+  {
+    "id": 18,
+    "roll": "MC011",
+    "name": "Niyati Saxena",
+    "email": "niyati.saxena11@example.com",
+    "course": "MCA",
+    "semester": "1",
+    "subjects": [
+      "Advanced Algorithms",
+      "Computer Networks",
+      "Discrete Mathematics",
+      "OS Architecture"
+    ]
+  },
+  {
+    "id": 19,
+    "roll": "MC012",
+    "name": "Harsh Tiwari",
+    "email": "harsh.tiwari12@example.com",
+    "course": "MCA",
+    "semester": "6",
+    "subjects": [
+      "Advanced AI",
+      "Distributed Systems",
+      "Blockchain",
+      "Natural Language Processing"
+    ]
+  },
+  {
+    "id": 20,
+    "roll": "MC013",
+    "name": "Rohit Bansal",
+    "email": "rohit.bansal13@example.com",
+    "course": "MCA",
+    "semester": "5",
+    "subjects": [
+      "Deep Learning",
+      "Internet of Things",
+      "Soft Computing",
+      "Research Methodology"
+    ]
+  },
+  {
+    "id": 21,
+    "roll": "BC014",
+    "name": "Ira Pandey",
+    "email": "ira.pandey14@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 22,
+    "roll": "B.015",
+    "name": "Suhani Bansal",
+    "email": "suhani.bansal15@example.com",
+    "course": "B.Com",
+    "semester": "4",
+    "subjects": [
+      "Auditing",
+      "Income Tax-II",
+      "Indirect Taxes",
+      "Corporate Finance"
+    ]
+  },
+  {
+    "id": 23,
+    "roll": "B.016",
+    "name": "Nikhil Verma",
+    "email": "nikhil.verma16@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 24,
+    "roll": "B.017",
+    "name": "Tanvi Patel",
+    "email": "tanvi.patel17@example.com",
+    "course": "B.Com",
+    "semester": "5",
+    "subjects": [
+      "Investment Management",
+      "Banking & Insurance",
+      "E-Commerce",
+      "Entrepreneurship"
+    ]
+  },
+  {
+    "id": 25,
+    "roll": "B.018",
+    "name": "Anika Goel",
+    "email": "anika.goel18@example.com",
+    "course": "B.Sc",
+    "semester": "5",
+    "subjects": [
+      "Solid State Physics",
+      "Abstract Algebra",
+      "Physical Chemistry",
+      "Ecology"
+    ]
+  },
+  {
+    "id": 26,
+    "roll": "BC019",
+    "name": "Ujjwal Gupta",
+    "email": "ujjwal.gupta19@example.com",
+    "course": "BCA",
+    "semester": "2",
+    "subjects": [
+      "Data Structures",
+      "OOPs with C++",
+      "Maths-II",
+      "Accountancy"
+    ]
+  },
+  {
+    "id": 27,
+    "roll": "B.020",
+    "name": "Ishani Saxena",
+    "email": "ishani.saxena20@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 28,
+    "roll": "MC021",
+    "name": "Aniruddh Shah",
+    "email": "aniruddh.shah21@example.com",
+    "course": "MCA",
+    "semester": "4",
+    "subjects": [
+      "Machine Learning",
+      "Cloud Computing",
+      "Mobile Computing",
+      "Information Security"
+    ]
+  },
+  {
+    "id": 29,
+    "roll": "MC022",
+    "name": "Aadhya Nair",
+    "email": "aadhya.nair22@example.com",
+    "course": "MCA",
+    "semester": "6",
+    "subjects": [
+      "Advanced AI",
+      "Distributed Systems",
+      "Blockchain",
+      "Natural Language Processing"
+    ]
+  },
+  {
+    "id": 30,
+    "roll": "B.023",
+    "name": "Vikram Shah",
+    "email": "vikram.shah23@example.com",
+    "course": "B.Sc",
+    "semester": "5",
+    "subjects": [
+      "Solid State Physics",
+      "Abstract Algebra",
+      "Physical Chemistry",
+      "Ecology"
+    ]
+  },
+  {
+    "id": 31,
+    "roll": "B.024",
+    "name": "Pia Garg",
+    "email": "pia.garg24@example.com",
+    "course": "B.Tech",
+    "semester": "3",
+    "subjects": [
+      "Data Structures",
+      "Digital Logic",
+      "Discrete Maths",
+      "OOPs"
+    ]
+  },
+  {
+    "id": 32,
+    "roll": "B.025",
+    "name": "Laksh Nair",
+    "email": "laksh.nair25@example.com",
+    "course": "B.Sc",
+    "semester": "3",
+    "subjects": [
+      "Thermal Physics",
+      "Real Analysis",
+      "Organic Chemistry",
+      "Optics"
+    ]
+  },
+  {
+    "id": 33,
+    "roll": "MC026",
+    "name": "Nakul Chauhan",
+    "email": "nakul.chauhan26@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 34,
+    "roll": "B.027",
+    "name": "Rohan Iyer",
+    "email": "rohan.iyer27@example.com",
+    "course": "B.Tech",
+    "semester": "3",
+    "subjects": [
+      "Data Structures",
+      "Digital Logic",
+      "Discrete Maths",
+      "OOPs"
+    ]
+  },
+  {
+    "id": 35,
+    "roll": "B.028",
+    "name": "Kunal Chauhan",
+    "email": "kunal.chauhan28@example.com",
+    "course": "B.Sc",
+    "semester": "5",
+    "subjects": [
+      "Solid State Physics",
+      "Abstract Algebra",
+      "Physical Chemistry",
+      "Ecology"
+    ]
+  },
+  {
+    "id": 36,
+    "roll": "B.029",
+    "name": "Amit Jain",
+    "email": "amit.jain29@example.com",
+    "course": "B.Tech",
+    "semester": "1",
+    "subjects": [
+      "Mathematics-I",
+      "Physics-I",
+      "Electrical Engg",
+      "Engg Drawing"
+    ]
+  },
+  {
+    "id": 37,
+    "roll": "B.030",
+    "name": "Siddharth Goel",
+    "email": "siddharth.goel30@example.com",
+    "course": "B.Tech",
+    "semester": "6",
+    "subjects": [
+      "Compiler Design",
+      "AI",
+      "Computer Graphics",
+      "Analysis of Algorithms"
+    ]
+  },
+  {
+    "id": 38,
+    "roll": "BC031",
+    "name": "Pranav Thakur",
+    "email": "pranav.thakur31@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 39,
+    "roll": "BC032",
+    "name": "Aniruddh Deshmukh",
+    "email": "aniruddh.deshmukh32@example.com",
+    "course": "BCA",
+    "semester": "1",
+    "subjects": [
+      "Fundamentals of IT",
+      "Programming in C",
+      "Maths-I",
+      "English"
+    ]
+  },
+  {
+    "id": 40,
+    "roll": "BC033",
+    "name": "Kartik Kumar",
+    "email": "kartik.kumar33@example.com",
+    "course": "BCA",
+    "semester": "5",
+    "subjects": [
+      "Web Development",
+      "Mobile App Dev",
+      "Cloud Computing",
+      "Cyber Security"
+    ]
+  },
+  {
+    "id": 41,
+    "roll": "MC034",
+    "name": "Manish Mishra",
+    "email": "manish.mishra34@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 42,
+    "roll": "MC035",
+    "name": "Sarthak Pandey",
+    "email": "sarthak.pandey35@example.com",
+    "course": "MCA",
+    "semester": "3",
+    "subjects": [
+      "Python for Data Science",
+      "Artificial Intelligence",
+      "Full Stack Web",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 43,
+    "roll": "MC036",
+    "name": "Ayush Chauhan",
+    "email": "ayush.chauhan36@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 44,
+    "roll": "B.037",
+    "name": "Sarthak Nair",
+    "email": "sarthak.nair37@example.com",
+    "course": "B.Com",
+    "semester": "1",
+    "subjects": [
+      "Financial Accounting",
+      "Business Law",
+      "Microeconomics",
+      "Business Org"
+    ]
+  },
+  {
+    "id": 45,
+    "roll": "MC038",
+    "name": "Raj Pandey",
+    "email": "raj.pandey38@example.com",
+    "course": "MCA",
+    "semester": "4",
+    "subjects": [
+      "Machine Learning",
+      "Cloud Computing",
+      "Mobile Computing",
+      "Information Security"
+    ]
+  },
+  {
+    "id": 46,
+    "roll": "B.039",
+    "name": "Isha Kulkarni",
+    "email": "isha.kulkarni39@example.com",
+    "course": "B.Com",
+    "semester": "1",
+    "subjects": [
+      "Financial Accounting",
+      "Business Law",
+      "Microeconomics",
+      "Business Org"
+    ]
+  },
+  {
+    "id": 47,
+    "roll": "B.040",
+    "name": "Vedant Goel",
+    "email": "vedant.goel40@example.com",
+    "course": "B.Com",
+    "semester": "1",
+    "subjects": [
+      "Financial Accounting",
+      "Business Law",
+      "Microeconomics",
+      "Business Org"
+    ]
+  },
+  {
+    "id": 48,
+    "roll": "B.041",
+    "name": "Dev Singh",
+    "email": "dev.singh41@example.com",
+    "course": "B.Sc",
+    "semester": "3",
+    "subjects": [
+      "Thermal Physics",
+      "Real Analysis",
+      "Organic Chemistry",
+      "Optics"
+    ]
+  },
+  {
+    "id": 49,
+    "roll": "B.042",
+    "name": "Tanvi Gupta",
+    "email": "tanvi.gupta42@example.com",
+    "course": "B.Com",
+    "semester": "3",
+    "subjects": [
+      "Cost Accounting",
+      "Income Tax-I",
+      "Management Principles",
+      "Marketing"
+    ]
+  },
+  {
+    "id": 50,
+    "roll": "B.043",
+    "name": "Piyush Jain",
+    "email": "piyush.jain43@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 51,
+    "roll": "B.044",
+    "name": "Aarav Pandey",
+    "email": "aarav.pandey44@example.com",
+    "course": "B.Com",
+    "semester": "2",
+    "subjects": [
+      "Corporate Accounting",
+      "Company Law",
+      "Macroeconomics",
+      "Business Maths"
+    ]
+  },
+  {
+    "id": 52,
+    "roll": "B.045",
+    "name": "Aadhya Chauhan",
+    "email": "aadhya.chauhan45@example.com",
+    "course": "B.Tech",
+    "semester": "3",
+    "subjects": [
+      "Data Structures",
+      "Digital Logic",
+      "Discrete Maths",
+      "OOPs"
+    ]
+  },
+  {
+    "id": 53,
+    "roll": "B.046",
+    "name": "Mehak Mehta",
+    "email": "mehak.mehta46@example.com",
+    "course": "B.Com",
+    "semester": "2",
+    "subjects": [
+      "Corporate Accounting",
+      "Company Law",
+      "Macroeconomics",
+      "Business Maths"
+    ]
+  },
+  {
+    "id": 54,
+    "roll": "BC047",
+    "name": "Shubham Jain",
+    "email": "shubham.jain47@example.com",
+    "course": "BCA",
+    "semester": "4",
+    "subjects": [
+      "Python",
+      "Software Enginering",
+      "Networking",
+      "Database Management"
+    ]
+  },
+  {
+    "id": 55,
+    "roll": "B.048",
+    "name": "Karan Kulkarni",
+    "email": "karan.kulkarni48@example.com",
+    "course": "B.Sc",
+    "semester": "5",
+    "subjects": [
+      "Solid State Physics",
+      "Abstract Algebra",
+      "Physical Chemistry",
+      "Ecology"
+    ]
+  },
+  {
+    "id": 56,
+    "roll": "BC049",
+    "name": "Siddharth Sharma",
+    "email": "siddharth.sharma49@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 57,
+    "roll": "BC050",
+    "name": "Utkarsh Reddy",
+    "email": "utkarsh.reddy50@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 58,
+    "roll": "B.051",
+    "name": "Ishaan Mehta",
+    "email": "ishaan.mehta51@example.com",
+    "course": "B.Tech",
+    "semester": "3",
+    "subjects": [
+      "Data Structures",
+      "Digital Logic",
+      "Discrete Maths",
+      "OOPs"
+    ]
+  },
+  {
+    "id": 59,
+    "roll": "B.052",
+    "name": "Niyati Tiwari",
+    "email": "niyati.tiwari52@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 60,
+    "roll": "B.053",
+    "name": "Nikhil Deshmukh",
+    "email": "nikhil.deshmukh53@example.com",
+    "course": "B.Com",
+    "semester": "6",
+    "subjects": [
+      "International Business",
+      "Human Resource Mgmt",
+      "GST",
+      "Governance & Ethics"
+    ]
+  },
+  {
+    "id": 61,
+    "roll": "MC054",
+    "name": "Naveen Shah",
+    "email": "naveen.shah54@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 62,
+    "roll": "B.055",
+    "name": "Sameer Kumar",
+    "email": "sameer.kumar55@example.com",
+    "course": "B.Tech",
+    "semester": "6",
+    "subjects": [
+      "Compiler Design",
+      "AI",
+      "Computer Graphics",
+      "Analysis of Algorithms"
+    ]
+  },
+  {
+    "id": 63,
+    "roll": "MC056",
+    "name": "Yuvraj Thakur",
+    "email": "yuvraj.thakur56@example.com",
+    "course": "MCA",
+    "semester": "3",
+    "subjects": [
+      "Python for Data Science",
+      "Artificial Intelligence",
+      "Full Stack Web",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 64,
+    "roll": "MC057",
+    "name": "Isha Verma",
+    "email": "isha.verma57@example.com",
+    "course": "MCA",
+    "semester": "3",
+    "subjects": [
+      "Python for Data Science",
+      "Artificial Intelligence",
+      "Full Stack Web",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 65,
+    "roll": "MC058",
+    "name": "Mohit Jain",
+    "email": "mohit.jain58@example.com",
+    "course": "MCA",
+    "semester": "4",
+    "subjects": [
+      "Machine Learning",
+      "Cloud Computing",
+      "Mobile Computing",
+      "Information Security"
+    ]
+  },
+  {
+    "id": 66,
+    "roll": "B.059",
+    "name": "Darsh Srivastava",
+    "email": "darsh.srivastava59@example.com",
+    "course": "B.Sc",
+    "semester": "4",
+    "subjects": [
+      "Waves & Oscillation",
+      "Linear Algebra",
+      "Inorganic Chemistry",
+      "Statistics"
+    ]
+  },
+  {
+    "id": 67,
+    "roll": "B.060",
+    "name": "Sandeep Chauhan",
+    "email": "sandeep.chauhan60@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 68,
+    "roll": "BC061",
+    "name": "Aryan Srivastava",
+    "email": "aryan.srivastava61@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 69,
+    "roll": "B.062",
+    "name": "Nitin Sharma",
+    "email": "nitin.sharma62@example.com",
+    "course": "B.Sc",
+    "semester": "1",
+    "subjects": [
+      "Mechanics",
+      "Calculus",
+      "Chemistry-I",
+      "English Composition"
+    ]
+  },
+  {
+    "id": 70,
+    "roll": "B.063",
+    "name": "Kabir Singh",
+    "email": "kabir.singh63@example.com",
+    "course": "B.Com",
+    "semester": "3",
+    "subjects": [
+      "Cost Accounting",
+      "Income Tax-I",
+      "Management Principles",
+      "Marketing"
+    ]
+  },
+  {
+    "id": 71,
+    "roll": "BC064",
+    "name": "Aditya Bansal",
+    "email": "aditya.bansal64@example.com",
+    "course": "BCA",
+    "semester": "2",
+    "subjects": [
+      "Data Structures",
+      "OOPs with C++",
+      "Maths-II",
+      "Accountancy"
+    ]
+  },
+  {
+    "id": 72,
+    "roll": "B.065",
+    "name": "Akash Kulkarni",
+    "email": "akash.kulkarni65@example.com",
+    "course": "B.Tech",
+    "semester": "1",
+    "subjects": [
+      "Mathematics-I",
+      "Physics-I",
+      "Electrical Engg",
+      "Engg Drawing"
+    ]
+  },
+  {
+    "id": 73,
+    "roll": "B.066",
+    "name": "Vikas Srivastava",
+    "email": "vikas.srivastava66@example.com",
+    "course": "B.Com",
+    "semester": "2",
+    "subjects": [
+      "Corporate Accounting",
+      "Company Law",
+      "Macroeconomics",
+      "Business Maths"
+    ]
+  },
+  {
+    "id": 74,
+    "roll": "BC067",
+    "name": "Naveen Shah",
+    "email": "naveen.shah67@example.com",
+    "course": "BCA",
+    "semester": "1",
+    "subjects": [
+      "Fundamentals of IT",
+      "Programming in C",
+      "Maths-I",
+      "English"
+    ]
+  },
+  {
+    "id": 75,
+    "roll": "B.068",
+    "name": "Daksh Reddy",
+    "email": "daksh.reddy68@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 76,
+    "roll": "B.069",
+    "name": "Yash Lodhi",
+    "email": "yash.lodhi69@example.com",
+    "course": "B.Sc",
+    "semester": "4",
+    "subjects": [
+      "Waves & Oscillation",
+      "Linear Algebra",
+      "Inorganic Chemistry",
+      "Statistics"
+    ]
+  },
+  {
+    "id": 77,
+    "roll": "BC070",
+    "name": "Kavya Bansal",
+    "email": "kavya.bansal70@example.com",
+    "course": "BCA",
+    "semester": "5",
+    "subjects": [
+      "Web Development",
+      "Mobile App Dev",
+      "Cloud Computing",
+      "Cyber Security"
+    ]
+  },
+  {
+    "id": 78,
+    "roll": "B.071",
+    "name": "Mansi Kumar",
+    "email": "mansi.kumar71@example.com",
+    "course": "B.Tech",
+    "semester": "3",
+    "subjects": [
+      "Data Structures",
+      "Digital Logic",
+      "Discrete Maths",
+      "OOPs"
+    ]
+  },
+  {
+    "id": 79,
+    "roll": "B.072",
+    "name": "Aadhya Lodhi",
+    "email": "aadhya.lodhi72@example.com",
+    "course": "B.Com",
+    "semester": "2",
+    "subjects": [
+      "Corporate Accounting",
+      "Company Law",
+      "Macroeconomics",
+      "Business Maths"
+    ]
+  },
+  {
+    "id": 80,
+    "roll": "B.073",
+    "name": "Rakesh Shah",
+    "email": "rakesh.shah73@example.com",
+    "course": "B.Com",
+    "semester": "4",
+    "subjects": [
+      "Auditing",
+      "Income Tax-II",
+      "Indirect Taxes",
+      "Corporate Finance"
+    ]
+  },
+  {
+    "id": 81,
+    "roll": "B.074",
+    "name": "Harsh Pandey",
+    "email": "harsh.pandey74@example.com",
+    "course": "B.Tech",
+    "semester": "4",
+    "subjects": [
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Theory of Computation"
+    ]
+  },
+  {
+    "id": 82,
+    "roll": "MC075",
+    "name": "Sameer Thakur",
+    "email": "sameer.thakur75@example.com",
+    "course": "MCA",
+    "semester": "1",
+    "subjects": [
+      "Advanced Algorithms",
+      "Computer Networks",
+      "Discrete Mathematics",
+      "OS Architecture"
+    ]
+  },
+  {
+    "id": 83,
+    "roll": "B.076",
+    "name": "Suhani Lodhi",
+    "email": "suhani.lodhi76@example.com",
+    "course": "B.Tech",
+    "semester": "6",
+    "subjects": [
+      "Compiler Design",
+      "AI",
+      "Computer Graphics",
+      "Analysis of Algorithms"
+    ]
+  },
+  {
+    "id": 84,
+    "roll": "MC077",
+    "name": "Vanya Chauhan",
+    "email": "vanya.chauhan77@example.com",
+    "course": "MCA",
+    "semester": "6",
+    "subjects": [
+      "Advanced AI",
+      "Distributed Systems",
+      "Blockchain",
+      "Natural Language Processing"
+    ]
+  },
+  {
+    "id": 85,
+    "roll": "BC078",
+    "name": "Kiara Iyer",
+    "email": "kiara.iyer78@example.com",
+    "course": "BCA",
+    "semester": "5",
+    "subjects": [
+      "Web Development",
+      "Mobile App Dev",
+      "Cloud Computing",
+      "Cyber Security"
+    ]
+  },
+  {
+    "id": 86,
+    "roll": "B.079",
+    "name": "Abhishek Solanki",
+    "email": "abhishek.solanki79@example.com",
+    "course": "B.Com",
+    "semester": "4",
+    "subjects": [
+      "Auditing",
+      "Income Tax-II",
+      "Indirect Taxes",
+      "Corporate Finance"
+    ]
+  },
+  {
+    "id": 87,
+    "roll": "MC080",
+    "name": "Sumit Nair",
+    "email": "sumit.nair80@example.com",
+    "course": "MCA",
+    "semester": "6",
+    "subjects": [
+      "Advanced AI",
+      "Distributed Systems",
+      "Blockchain",
+      "Natural Language Processing"
+    ]
+  },
+  {
+    "id": 88,
+    "roll": "B.081",
+    "name": "Karan Verma",
+    "email": "karan.verma81@example.com",
+    "course": "B.Sc",
+    "semester": "1",
+    "subjects": [
+      "Mechanics",
+      "Calculus",
+      "Chemistry-I",
+      "English Composition"
+    ]
+  },
+  {
+    "id": 89,
+    "roll": "BC082",
+    "name": "Dev Sharma",
+    "email": "dev.sharma82@example.com",
+    "course": "BCA",
+    "semester": "3",
+    "subjects": [
+      "Java Programming",
+      "OS",
+      "DBMS",
+      "Computer Organization"
+    ]
+  },
+  {
+    "id": 90,
+    "roll": "MC083",
+    "name": "Nikhil Kulkarni",
+    "email": "nikhil.kulkarni83@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 91,
+    "roll": "B.084",
+    "name": "Arjun Rathore",
+    "email": "arjun.rathore84@example.com",
+    "course": "B.Com",
+    "semester": "6",
+    "subjects": [
+      "International Business",
+      "Human Resource Mgmt",
+      "GST",
+      "Governance & Ethics"
+    ]
+  },
+  {
+    "id": 92,
+    "roll": "MC085",
+    "name": "Pia Kulkarni",
+    "email": "pia.kulkarni85@example.com",
+    "course": "MCA",
+    "semester": "5",
+    "subjects": [
+      "Deep Learning",
+      "Internet of Things",
+      "Soft Computing",
+      "Research Methodology"
+    ]
+  },
+  {
+    "id": 93,
+    "roll": "MC086",
+    "name": "Sarthak Rathore",
+    "email": "sarthak.rathore86@example.com",
+    "course": "MCA",
+    "semester": "3",
+    "subjects": [
+      "Python for Data Science",
+      "Artificial Intelligence",
+      "Full Stack Web",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 94,
+    "roll": "MC087",
+    "name": "Isha Goel",
+    "email": "isha.goel87@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 95,
+    "roll": "B.088",
+    "name": "Vikram Garg",
+    "email": "vikram.garg88@example.com",
+    "course": "B.Sc",
+    "semester": "2",
+    "subjects": [
+      "Electricity & Magnetism",
+      "Algebra",
+      "Chemistry-II",
+      "Communication Skills"
+    ]
+  },
+  {
+    "id": 96,
+    "roll": "B.089",
+    "name": "Suhani Solanki",
+    "email": "suhani.solanki89@example.com",
+    "course": "B.Sc",
+    "semester": "6",
+    "subjects": [
+      "Nuclear Physics",
+      "Complex Analysis",
+      "Analytical Chemistry",
+      "Genetics"
+    ]
+  },
+  {
+    "id": 97,
+    "roll": "MC090",
+    "name": "Anika Iyer",
+    "email": "anika.iyer90@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 98,
+    "roll": "B.091",
+    "name": "Aanya Singh",
+    "email": "aanya.singh91@example.com",
+    "course": "B.Sc",
+    "semester": "1",
+    "subjects": [
+      "Mechanics",
+      "Calculus",
+      "Chemistry-I",
+      "English Composition"
+    ]
+  },
+  {
+    "id": 99,
+    "roll": "MC092",
+    "name": "Isha Bansal",
+    "email": "isha.bansal92@example.com",
+    "course": "MCA",
+    "semester": "3",
+    "subjects": [
+      "Python for Data Science",
+      "Artificial Intelligence",
+      "Full Stack Web",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 100,
+    "roll": "B.093",
+    "name": "Suraj Nair",
+    "email": "suraj.nair93@example.com",
+    "course": "B.Sc",
+    "semester": "5",
+    "subjects": [
+      "Solid State Physics",
+      "Abstract Algebra",
+      "Physical Chemistry",
+      "Ecology"
+    ]
+  },
+  {
+    "id": 101,
+    "roll": "B.094",
+    "name": "Dev Gupta",
+    "email": "dev.gupta94@example.com",
+    "course": "B.Tech",
+    "semester": "1",
+    "subjects": [
+      "Mathematics-I",
+      "Physics-I",
+      "Electrical Engg",
+      "Engg Drawing"
+    ]
+  },
+  {
+    "id": 102,
+    "roll": "MC095",
+    "name": "Pranav Patel",
+    "email": "pranav.patel95@example.com",
+    "course": "MCA",
+    "semester": "1",
+    "subjects": [
+      "Advanced Algorithms",
+      "Computer Networks",
+      "Discrete Mathematics",
+      "OS Architecture"
+    ]
+  },
+  {
+    "id": 103,
+    "roll": "B.096",
+    "name": "Raj Tiwari",
+    "email": "raj.tiwari96@example.com",
+    "course": "B.Tech",
+    "semester": "2",
+    "subjects": [
+      "Mathematics-II",
+      "Physics-II",
+      "Mechanics",
+      "Programming in C"
+    ]
+  },
+  {
+    "id": 104,
+    "roll": "BC097",
+    "name": "Vikas Shah",
+    "email": "vikas.shah97@example.com",
+    "course": "BCA",
+    "semester": "6",
+    "subjects": [
+      "AI",
+      "Big Data",
+      "Machine Learning",
+      "Software Testing"
+    ]
+  },
+  {
+    "id": 105,
+    "roll": "B.098",
+    "name": "Laksh Lodhi",
+    "email": "laksh.lodhi98@example.com",
+    "course": "B.Sc",
+    "semester": "2",
+    "subjects": [
+      "Electricity & Magnetism",
+      "Algebra",
+      "Chemistry-II",
+      "Communication Skills"
+    ]
+  },
+  {
+    "id": 106,
+    "roll": "B.099",
+    "name": "Nitin Jain",
+    "email": "nitin.jain99@example.com",
+    "course": "B.Com",
+    "semester": "6",
+    "subjects": [
+      "International Business",
+      "Human Resource Mgmt",
+      "GST",
+      "Governance & Ethics"
+    ]
+  },
+  {
+    "id": 107,
+    "roll": "B.100",
+    "name": "Tanvi Singh",
+    "email": "tanvi.singh100@example.com",
+    "course": "B.Sc",
+    "semester": "6",
+    "subjects": [
+      "Nuclear Physics",
+      "Complex Analysis",
+      "Analytical Chemistry",
+      "Genetics"
+    ]
+  },
+  {
+    "id": 108,
+    "roll": "MC101",
+    "name": "Vanya Mehta",
+    "email": "vanya.mehta101@example.com",
+    "course": "MCA",
+    "semester": "2",
+    "subjects": [
+      "Advanced Java",
+      "DBMS & SQL",
+      "Software Engineering",
+      "Optimization"
+    ]
+  },
+  {
+    "id": 109,
+    "roll": "B.102",
+    "name": "Mansi Saxena",
+    "email": "mansi.saxena102@example.com",
+    "course": "B.Sc",
+    "semester": "4",
+    "subjects": [
+      "Waves & Oscillation",
+      "Linear Algebra",
+      "Inorganic Chemistry",
+      "Statistics"
+    ]
+  },
+  {
+    "id": 110,
+    "roll": "B.103",
+    "name": "Kartik Garg",
+    "email": "kartik.garg103@example.com",
+    "course": "B.Com",
+    "semester": "4",
+    "subjects": [
+      "Auditing",
+      "Income Tax-II",
+      "Indirect Taxes",
+      "Corporate Finance"
+    ]
+  },
+  {
+    "id": 111,
+    "roll": "MC104",
+    "name": "Avni Kumar",
+    "email": "avni.kumar104@example.com",
+    "course": "MCA",
+    "semester": "4",
+    "subjects": [
+      "Machine Learning",
+      "Cloud Computing",
+      "Mobile Computing",
+      "Information Security"
+    ]
+  },
+  {
+    "id": 112,
+    "roll": "MC105",
+    "name": "Aarav Srivastava",
+    "email": "aarav.srivastava105@example.com",
+    "course": "MCA",
+    "semester": "1",
+    "subjects": [
+      "Advanced Algorithms",
+      "Computer Networks",
+      "Discrete Mathematics",
+      "OS Architecture"
+    ]
+  },
+  {
+    "roll": "B91",
+    "name": "virat kohli",
+    "email": "vira@abc.com",
+    "course": "B.Tech",
+    "semester": "8",
+    "subjects": [],
+    "id": 113
+  },
+  {
+    "roll": "A4",
+    "name": "Kartik sharma",
+    "email": "kartik@abc.com",
+    "course": "B.Sc",
+    "semester": "2",
+    "subjects": [
+      "Electricity & Magnetism"
+    ],
+    "id": 114
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "users": [],
+  "students": [],
+  "attendanceLogs": [],
+  "settings": {},
+  "announcements": [],
+  "subjects": [],
+  "courses": [
+    {
+      "id": 1,
+      "name": "B.Tech"
+    },
+    {
+      "id": 2,
+      "name": "B.Sc"
+    },
+    {
+      "id": 3,
+      "name": "B.Com"
+    }
+  ]
+}

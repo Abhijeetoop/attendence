@@ -1,0 +1,96 @@
+[
+  {
+    "date": "2026-03-16",
+    "course": "B.Tech",
+    "semester": "1",
+    "subject": "operating system",
+    "presenter": "Admin User",
+    "records": [
+      {
+        "studentId": 1,
+        "status": "present"
+      }
+    ],
+    "id": 1773649638892
+  },
+  {
+    "date": "2026-03-16",
+    "course": "B.Tech",
+    "semester": "1",
+    "subject": "operating system",
+    "presenter": "Main Admin",
+    "records": [
+      {
+        "studentId": 1,
+        "status": "absent"
+      }
+    ],
+    "id": 1773661816028
+  },
+  {
+    "date": "2026-03-16",
+    "course": "B.Sc",
+    "semester": "3",
+    "subject": "Thermal Physics",
+    "presenter": "Main Admin",
+    "records": [
+      {
+        "studentId": 32,
+        "status": "absent"
+      },
+      {
+        "studentId": 48,
+        "status": "present"
+      }
+    ],
+    "id": 1773662301296
+  },
+  {
+    "date": "2026-03-16",
+    "course": "B.Tech",
+    "semester": "1",
+    "subject": "Mathematics-I",
+    "presenter": "Main Admin",
+    "records": [
+      {
+        "studentId": 1,
+        "status": "present"
+      },
+      {
+        "studentId": 12,
+        "status": "absent"
+      },
+      {
+        "studentId": 36,
+        "status": "absent"
+      },
+      {
+        "studentId": 72,
+        "status": "present"
+      },
+      {
+        "studentId": 101,
+        "status": "present"
+      }
+    ],
+    "id": 1773662825795
+  },
+  {
+    "date": "2026-03-16",
+    "course": "B.Sc",
+    "semester": "3",
+    "subject": "Real Analysis",
+    "presenter": "Main Admin",
+    "records": [
+      {
+        "studentId": 32,
+        "status": "present"
+      },
+      {
+        "studentId": 48,
+        "status": "absent"
+      }
+    ],
+    "id": 1773666426180
+  }
+]
